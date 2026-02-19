@@ -5,5 +5,14 @@ img{
 #pp{
     display: flex;
     flex-wrap: wrap;
+    color: aliceblue;
     
+}
+body {
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: rgb(0, 20, 48);
 }
