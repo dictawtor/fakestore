@@ -4,18 +4,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style/style.css">
     <title>Document</title>
 </head>
 
 <body>
-    <button><a href="login.html">Login</a></button>
-    
-    <div id="pp"></div>
-    
-    
-    <script type="module" src="index.js"></script>
+
+    <header>
+
+        <div class="head">
+            <h1>Welcome </h1>
+            <div class="btns">
+                   <button id="login"><i class="fas fa-user"></i> Login</button>
+            <button id="dashbord"><i class="fas fa-tachometer-alt"></i> Dashbord</button>
+            </div>
+         
+        </div>
+
+
+        <div class="search">
+            <h1>Shop</h1>
+            <input type="search" name="search" id="searchInput" placeholder="Search for products...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+
+
+    </header>
+   
+
+    <main>
+        <div class="products-container" id="productsContainer">
+            <!-- Products will be dynamically inserted here --> 
+             
+        </div>
+        <div class="category-container">
+            <h3><i class="fas fa-list"></i> Categories</h3>
+            <ul>
+                <li>All</li>
+                <li>Electronics</li>
+                <li>Jewelry</li>
+                <li>Men's Clothing</li>
+                <li>Women's Clothing</li>
+            </ul>
+        </div>
+    </main>
+
+    <script type="module" src="js/index.js"></script>
 </body>
 
 </html>

@@ -4,7 +4,10 @@ const postData = async (path , data) => {
     try {
         const response = await fetch(`${BaseURL}/${path}` ,{
               method: 'POST',
-             headers: { 'Content-Type': 'application/json' },
+             headers: { 
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${document.cookie.split("=")[1]}`
+            },
               body: JSON.stringify(data),
               
 
